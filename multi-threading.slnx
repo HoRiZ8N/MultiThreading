@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="multi-threading/multi-threading.vcxproj" Id="7a69d1c7-0d8f-43a8-99d4-72218a402abf" />
+</Solution>
